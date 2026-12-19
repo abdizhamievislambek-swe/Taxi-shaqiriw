@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Taxi shaqiriw"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:01:50 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLTlBNkM5OEw7MjAyNi0xMi0xOTsiMDM6Mzg6MTIgIjsyNjI1"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLTlBNkM5OEw7MjAyNi0xMi0xOTsiMDQ6MDE6NTAgIjsxOzI3MjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="tarif" type="Integer" array="False" size=""/>
+            <declare name="masofa" type="Real" array="False" size=""/>
+            <declare name="jami" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ismingizni kiriting&quot;" newline="True"/>
+            <input variable="ism"/>
+            <output expression="&quot;Econom-1$/km, Komfort-2$/km, Biznes-3$/km&quot;" newline="True"/>
+            <input variable="tarif"/>
+            <output expression="&quot;Masofani kiriting&quot;" newline="True"/>
+            <input variable="masofa"/>
+            <if expression="0&gt;=masofa">
+                <then>
+                    <output expression="&quot;Masofa xato&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="tarif=1">
+                        <then>
+                            <output expression="&quot;Econom&quot; &amp; &quot; &quot; &amp; tarif*masofa+2 &amp; &quot; &quot; &amp; &quot;2$ chaqiruv haqqi&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="tarif=2">
+                                <then>
+                                    <output expression="&quot;Komfort&quot; &amp; &quot; &quot; &amp; tarif*masofa+2 &amp; &quot; &quot; &amp; &quot;2$ chaqiruv haqqi&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="tarif=3">
+                                        <then>
+                                            <output expression="&quot;Biznes&quot; &amp; &quot; &quot; &amp; tarif*masofa+2 &amp; &quot; &quot; &amp; &quot;2$ chaqiruv haqqi&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Bizda bunday tarif yoq&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
